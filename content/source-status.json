@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-03T18:03:34.206Z",
+  "fetchedAt": "2026-12-04T23:10:16.484Z",
   "sources": [
     {
       "repository": "KKKKhazix/khazix-skills",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-11-18T12:51:25Z",
-      "updatedAt": "2026-12-03T17:10:18Z",
-      "stars": 22783
+      "updatedAt": "2026-12-04T22:45:38Z",
+      "stars": 22796
     },
     {
       "repository": "PnakotusLabs/ExpertWiki",
@@ -37,9 +37,9 @@
       "repository": "anthropics/skills",
       "status": "active",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-03T05:36:07Z",
-      "updatedAt": "2026-12-03T18:01:35Z",
-      "stars": 203962
+      "pushedAt": "2026-12-04T17:29:03Z",
+      "updatedAt": "2026-12-04T23:10:09Z",
+      "stars": 204399
     },
     {
       "repository": "eli-labz/Godcoder",
@@ -78,16 +78,16 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-06-13T06:29:56Z",
-      "updatedAt": "2026-12-01T12:44:11Z",
-      "stars": 782
+      "updatedAt": "2026-12-04T16:35:08Z",
+      "stars": 781
     },
     {
       "repository": "eze-is/web-access",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-10-14T11:30:02Z",
-      "updatedAt": "2026-12-03T17:09:19Z",
-      "stars": 9511
+      "updatedAt": "2026-12-04T18:54:22Z",
+      "stars": 9522
     },
     {
       "repository": "kangarooking/agnes-free-model-skills",
@@ -102,16 +102,16 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-10-02T03:17:52Z",
-      "updatedAt": "2026-12-03T16:41:04Z",
-      "stars": 13533
+      "updatedAt": "2026-12-04T17:21:57Z",
+      "stars": 13556
     },
     {
       "repository": "kangarooking/kangarooking-skills",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-11-17T02:24:50Z",
-      "updatedAt": "2026-12-03T03:35:38Z",
-      "stars": 784
+      "updatedAt": "2026-12-04T13:54:11Z",
+      "stars": 785
     },
     {
       "repository": "kangarooking/mobileclaw",
@@ -142,24 +142,24 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-11-28T05:13:56Z",
-      "updatedAt": "2026-12-03T18:02:25Z",
-      "stars": 332106
+      "updatedAt": "2026-12-04T23:09:48Z",
+      "stars": 332817
     },
     {
       "repository": "tanweai/pua",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-09-09T10:28:14Z",
-      "updatedAt": "2026-12-03T13:33:43Z",
-      "stars": 19925
+      "updatedAt": "2026-12-04T22:34:44Z",
+      "stars": 19936
     },
     {
       "repository": "thedotmack/claude-mem",
       "status": "active",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-03T17:35:01Z",
-      "updatedAt": "2026-12-03T18:00:56Z",
-      "stars": 121551
+      "pushedAt": "2026-12-04T19:34:42Z",
+      "updatedAt": "2026-12-04T23:02:38Z",
+      "stars": 121756
     }
   ]
 }
