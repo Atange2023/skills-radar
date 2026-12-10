@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-09T01:49:18.898Z",
+  "fetchedAt": "2026-12-10T06:14:40.316Z",
   "sources": [
     {
       "repository": "KKKKhazix/khazix-skills",
       "status": "active",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-18T12:51:25Z",
-      "updatedAt": "2026-12-09T00:57:38Z",
-      "stars": 22870
+      "pushedAt": "2026-12-09T21:52:01Z",
+      "updatedAt": "2026-12-10T06:12:28Z",
+      "stars": 23043
     },
     {
       "repository": "PnakotusLabs/ExpertWiki",
@@ -38,8 +38,8 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-12-04T17:29:03Z",
-      "updatedAt": "2026-12-09T01:43:05Z",
-      "stars": 205953
+      "updatedAt": "2026-12-10T06:13:00Z",
+      "stars": 206480
     },
     {
       "repository": "eli-labz/Godcoder",
@@ -86,40 +86,40 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-10-14T11:30:02Z",
-      "updatedAt": "2026-12-09T01:14:59Z",
-      "stars": 9543
+      "updatedAt": "2026-12-10T05:54:24Z",
+      "stars": 9551
     },
     {
       "repository": "kangarooking/agnes-free-model-skills",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-06-01T12:47:31Z",
-      "updatedAt": "2026-11-25T06:30:31Z",
-      "stars": 204
+      "updatedAt": "2026-12-09T13:00:21Z",
+      "stars": 203
     },
     {
       "repository": "kangarooking/cangjie-skill",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-10-02T03:17:52Z",
-      "updatedAt": "2026-12-09T00:57:39Z",
-      "stars": 13643
+      "updatedAt": "2026-12-10T06:11:30Z",
+      "stars": 13674
     },
     {
       "repository": "kangarooking/kangarooking-skills",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-11-17T02:24:50Z",
-      "updatedAt": "2026-12-09T00:57:37Z",
-      "stars": 791
+      "updatedAt": "2026-12-09T15:02:02Z",
+      "stars": 792
     },
     {
       "repository": "kangarooking/mobileclaw",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-04-06T16:51:49Z",
-      "updatedAt": "2026-10-24T23:45:11Z",
-      "stars": 108
+      "updatedAt": "2026-12-09T13:00:18Z",
+      "stars": 107
     },
     {
       "repository": "kangarooking/system-prompt-skills",
@@ -141,25 +141,25 @@
       "repository": "obra/superpowers",
       "status": "active",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-08T22:02:13Z",
-      "updatedAt": "2026-12-09T01:48:44Z",
-      "stars": 335054
+      "pushedAt": "2026-12-10T05:19:38Z",
+      "updatedAt": "2026-12-10T06:08:51Z",
+      "stars": 335623
     },
     {
       "repository": "tanweai/pua",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-09-09T10:28:14Z",
-      "updatedAt": "2026-12-09T01:16:04Z",
-      "stars": 19965
+      "updatedAt": "2026-12-10T05:21:30Z",
+      "stars": 19977
     },
     {
       "repository": "thedotmack/claude-mem",
       "status": "active",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-08T22:39:03Z",
-      "updatedAt": "2026-12-09T01:35:39Z",
-      "stars": 122269
+      "pushedAt": "2026-12-10T05:16:37Z",
+      "updatedAt": "2026-12-10T06:03:00Z",
+      "stars": 122403
     }
   ]
 }
