@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-15T12:36:52.956Z",
+  "fetchedAt": "2026-12-16T07:41:50.483Z",
   "sources": [
     {
       "repository": "KKKKhazix/khazix-skills",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-12-09T21:52:01Z",
-      "updatedAt": "2026-12-15T12:19:23Z",
-      "stars": 23859
+      "updatedAt": "2026-12-16T07:39:50Z",
+      "stars": 23910
     },
     {
       "repository": "PnakotusLabs/ExpertWiki",
@@ -38,8 +38,8 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-12-04T17:29:03Z",
-      "updatedAt": "2026-12-15T12:36:01Z",
-      "stars": 208273
+      "updatedAt": "2026-12-16T07:40:53Z",
+      "stars": 208537
     },
     {
       "repository": "eli-labz/Godcoder",
@@ -78,16 +78,16 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-06-13T06:29:56Z",
-      "updatedAt": "2026-12-13T11:03:49Z",
-      "stars": 779
+      "updatedAt": "2026-12-16T00:02:56Z",
+      "stars": 780
     },
     {
       "repository": "eze-is/web-access",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-10-14T11:30:02Z",
-      "updatedAt": "2026-12-15T07:13:30Z",
-      "stars": 9560
+      "updatedAt": "2026-12-15T23:58:50Z",
+      "stars": 9561
     },
     {
       "repository": "kangarooking/agnes-free-model-skills",
@@ -102,8 +102,8 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-10-02T03:17:52Z",
-      "updatedAt": "2026-12-15T10:33:22Z",
-      "stars": 13779
+      "updatedAt": "2026-12-16T06:01:34Z",
+      "stars": 13792
     },
     {
       "repository": "kangarooking/kangarooking-skills",
@@ -126,8 +126,8 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-05-04T05:20:59Z",
-      "updatedAt": "2026-12-14T19:11:58Z",
-      "stars": 234
+      "updatedAt": "2026-12-16T03:17:01Z",
+      "stars": 235
     },
     {
       "repository": "kangarooking/x-skills",
@@ -141,25 +141,25 @@
       "repository": "obra/superpowers",
       "status": "active",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-12T00:33:23Z",
-      "updatedAt": "2026-12-15T12:36:52Z",
-      "stars": 338159
+      "pushedAt": "2026-12-15T23:21:03Z",
+      "updatedAt": "2026-12-16T07:40:57Z",
+      "stars": 338776
     },
     {
       "repository": "tanweai/pua",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-09-09T10:28:14Z",
-      "updatedAt": "2026-12-15T10:45:27Z",
-      "stars": 19999
+      "updatedAt": "2026-12-16T00:56:46Z",
+      "stars": 19998
     },
     {
       "repository": "thedotmack/claude-mem",
       "status": "active",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-15T12:36:09Z",
-      "updatedAt": "2026-12-15T12:34:06Z",
-      "stars": 122980
+      "pushedAt": "2026-12-16T07:09:42Z",
+      "updatedAt": "2026-12-16T07:31:38Z",
+      "stars": 123057
     }
   ]
 }
