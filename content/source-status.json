@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-18T20:29:06.674Z",
+  "fetchedAt": "2026-12-19T19:46:46.758Z",
   "sources": [
     {
       "repository": "KKKKhazix/khazix-skills",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-12-09T21:52:01Z",
-      "updatedAt": "2026-12-18T20:08:29Z",
-      "stars": 24218
+      "updatedAt": "2026-12-19T19:14:01Z",
+      "stars": 24263
     },
     {
       "repository": "PnakotusLabs/ExpertWiki",
@@ -38,8 +38,8 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-12-17T21:38:31Z",
-      "updatedAt": "2026-12-18T20:26:40Z",
-      "stars": 209391
+      "updatedAt": "2026-12-19T19:38:21Z",
+      "stars": 209831
     },
     {
       "repository": "eli-labz/Godcoder",
@@ -86,8 +86,8 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-10-14T11:30:02Z",
-      "updatedAt": "2026-12-18T08:05:42Z",
-      "stars": 9564
+      "updatedAt": "2026-12-19T18:58:53Z",
+      "stars": 9565
     },
     {
       "repository": "kangarooking/agnes-free-model-skills",
@@ -102,16 +102,16 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-10-02T03:17:52Z",
-      "updatedAt": "2026-12-18T19:14:42Z",
-      "stars": 13844
+      "updatedAt": "2026-12-19T16:43:03Z",
+      "stars": 13855
     },
     {
       "repository": "kangarooking/kangarooking-skills",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-11-17T02:24:50Z",
-      "updatedAt": "2026-12-17T05:50:24Z",
-      "stars": 796
+      "updatedAt": "2026-12-19T10:06:46Z",
+      "stars": 797
     },
     {
       "repository": "kangarooking/mobileclaw",
@@ -142,24 +142,24 @@
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-12-18T17:52:18Z",
-      "updatedAt": "2026-12-18T20:25:09Z",
-      "stars": 340367
+      "updatedAt": "2026-12-19T19:44:27Z",
+      "stars": 340838
     },
     {
       "repository": "tanweai/pua",
       "status": "active",
       "defaultBranch": "main",
       "pushedAt": "2026-09-09T10:28:14Z",
-      "updatedAt": "2026-12-18T17:16:54Z",
-      "stars": 20016
+      "updatedAt": "2026-12-19T13:43:21Z",
+      "stars": 20015
     },
     {
       "repository": "thedotmack/claude-mem",
       "status": "active",
       "defaultBranch": "main",
-      "pushedAt": "2026-12-18T19:58:17Z",
-      "updatedAt": "2026-12-18T20:04:32Z",
-      "stars": 123336
+      "pushedAt": "2026-12-19T19:46:26Z",
+      "updatedAt": "2026-12-19T19:38:15Z",
+      "stars": 123450
     }
   ]
 }
